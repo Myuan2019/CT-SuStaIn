@@ -1,0 +1,7 @@
+"metric","value"
+"subject_accuracy",0.995
+"visit_stage_accuracy",0.488262910798122
+"visit_stage_mae",0.598591549295775
+"exact_orders",2
+"sojourn_mae_stages_0_8_years",0.210543662599314
+"sojourn_mae_stages_1_8_years",0.161312267014231
